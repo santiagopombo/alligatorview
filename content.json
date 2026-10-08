@@ -1,0 +1,165 @@
+{
+  "site": {
+    "title": "Alligator View — Providencia, Colombia",
+    "description": "A private Caribbean villa in Southwest Bay, Providencia Island, Colombia. 4 bedrooms, sleeps 8, 20 metres from the beach.",
+    "domain": "alligatorview.com"
+  },
+
+  "nav": {
+    "logo": "Alligator View",
+    "links": [
+      { "label": "The Villa",  "href": "#intro" },
+      { "label": "Gallery",   "href": "#gallery" },
+      { "label": "Rooms",     "href": "#rooms" },
+      { "label": "Location",  "href": "#location" },
+      { "label": "Contact",   "href": "#contact" }
+    ],
+    "cta": { "label": "Check Availability", "href": "#contact" }
+  },
+
+  "hero": {
+    "eyebrow": "Southwest Bay · Providencia Island · Colombia",
+    "title": "Alligator View",
+    "subtitle": "Caribbean Private Villa",
+    "tagline": "20 metres from the sea · 8 guests · 400 m²",
+    "image": "images/exterior.jpg",
+    "cta_primary": { "label": "Check Availability", "href": "#contact" },
+    "cta_ghost":   { "label": "Explore the Villa",  "href": "#intro" }
+  },
+
+  "stats": [
+    { "number": "400",   "label": "m² Interior" },
+    { "number": "1,800", "label": "m² Garden" },
+    { "number": "4",     "label": "Bedrooms" },
+    { "number": "3+",    "label": "Bathrooms" },
+    { "number": "8",     "label": "Max Guests" },
+    { "number": "20m",   "label": "From the Beach" }
+  ],
+
+  "intro": {
+    "eyebrow": "The Last Refuge",
+    "title": "A Mountain in a Turquoise Sea",
+    "quote": {
+      "text": "Providencia, 'el último refugio', conserva una milagrosa serenidad en medio de la tempestad del mundo.",
+      "attribution": "René Rebetez"
+    },
+    "body": [
+      "Tucked into Southwest Bay — one of the finest beaches on the island — Alligator View is a beautifully crafted Caribbean villa with full bay views, direct beach access, and absolute privacy. Cross the coastal road and descend a short staircase: you are at the water's edge.",
+      "Providencia sits in the southern Caribbean, off the coasts of Costa Rica and Nicaragua. Seven kilometres long and four wide, it belongs to Colombia's San Andrés Archipelago. Thanks to its relative isolation, the island remains immaculate: white-sand beaches free of crowds, rugged jungle, and crystalline waters."
+    ],
+    "image_main":    "images/deck-ocean-view.jpg",
+    "image_overlay": "images/exterior.jpg",
+    "tag": { "number": "3", "label": "Floors" }
+  },
+
+  "gallery": {
+    "eyebrow": "Visual Tour",
+    "title": "The House & Views",
+    "images": [
+      { "src": "images/exterior.jpg",          "label": "Exterior" },
+      { "src": "images/deck-ocean-view.jpg",   "label": "Main Deck" },
+      { "src": "images/deck-dining-table.jpg", "label": "Outdoor Dining" },
+      { "src": "https://static.wixstatic.com/media/e6a92f_2a9fb824f2c44d338ab71c5bc43c4742.jpg/v1/fill/w_1024,h_683,al_c,q_85,enc_avif,quality_auto/e6a92f_2a9fb824f2c44d338ab71c5bc43c4742.jpg", "label": "Southwest Bay" },
+      { "src": "https://static.wixstatic.com/media/e6a92f_33120ad8f9754667a3c72d19cde83611~mv2.png/v1/fill/w_980,h_735,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/e6a92f_33120ad8f9754667a3c72d19cde83611~mv2.png", "label": "Sun Terrace" }
+    ]
+  },
+
+  "rooms": {
+    "eyebrow": "Accommodations",
+    "title": "Rooms & Spaces",
+    "cards": [
+      {
+        "title": "Main Floor Suite",
+        "description": "Queen-size bed with balcony, ceiling fan, A/C, flat-screen TV with cable. Private bathroom. Direct access to the living and dining area.",
+        "image": "https://static.wixstatic.com/media/e6a92f_74137b6806c24fc6946d39539c216820.jpg/v1/fill/w_980,h_664,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e6a92f_74137b6806c24fc6946d39539c216820.jpg",
+        "link": "Reserve"
+      },
+      {
+        "title": "Lower Floor Rooms ×2",
+        "description": "Two rooms each with twin beds, ensuite bathroom, ceiling fan, and A/C. Independent access via the stone terrace with hammocks.",
+        "image": "https://static.wixstatic.com/media/e6a92f_59756a71fd1b47a9b70ef68b3d949745~mv2.jpeg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e6a92f_59756a71fd1b47a9b70ef68b3d949745~mv2.jpeg",
+        "link": "Reserve"
+      },
+      {
+        "title": "Loft Attic",
+        "description": "Reached by a ship-style ladder. Two single beds. Opens onto a sun-drenched rooftop terrace with panoramic bay views.",
+        "image": "https://static.wixstatic.com/media/e6a92f_69de787c3e334e7c880c82fc4a6dbfb9.jpg/v1/fill/w_980,h_645,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e6a92f_69de787c3e334e7c880c82fc4a6dbfb9.jpg",
+        "link": "Reserve"
+      },
+      {
+        "title": "Bathrooms",
+        "description": "Three full bathrooms with handpainted tile detail plus an outdoor shower. Each lower-floor bedroom has its own ensuite.",
+        "image": "https://static.wixstatic.com/media/e6a92f_af296c12083b4d20970c9e5ef85cbdf6.jpg/v1/fill/w_980,h_657,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e6a92f_af296c12083b4d20970c9e5ef85cbdf6.jpg",
+        "link": "Reserve"
+      },
+      {
+        "title": "Main Deck — Dining & Living",
+        "description": "The beating heart of the house: a covered deck with an 8-seat teak table, wicker lounge furniture, hammocks, and unobstructed views over Southwest Bay. The open-plan kitchen flows directly onto this space.",
+        "image": "images/deck-dining-table.jpg",
+        "link": "Reserve the whole villa",
+        "wide": true
+      }
+    ]
+  },
+
+  "amenities": {
+    "eyebrow": "What's Included",
+    "title": "The Villa at a Glance",
+    "image": "images/deck-ocean-view.jpg",
+    "items": [
+      { "title": "400 m² · 3 Floors",             "detail": "Private villa, 1,800 m² garden" },
+      { "title": "4 Bedrooms · 8 Guests",          "detail": "3 rooms + loft attic" },
+      { "title": "20m from Southwest Bay",         "detail": "White sand, no crowds" },
+      { "title": "3 Bathrooms + Outdoor Shower",   "detail": "Handpainted tile detail" },
+      { "title": "WiFi & Cable TV",                "detail": "2 flat-screen TVs" },
+      { "title": "Fully Equipped Kitchen",         "detail": "Open-plan, all appliances" },
+      { "title": "Air Conditioning",               "detail": "All bedrooms + ceiling fans" },
+      { "title": "Covered Deck + Stone Terrace",   "detail": "Hammocks, outdoor dining" },
+      { "title": "Rooftop Sun Terrace",            "detail": "Loungers, full bay panorama" },
+      { "title": "Solar Panels",                   "detail": "Sustainable Caribbean living" }
+    ]
+  },
+
+  "location": {
+    "eyebrow": "Where to Find Us",
+    "title": "Southwest Bay, Providencia",
+    "body": [
+      "Providencia Island sits in the southwestern Caribbean, roughly equidistant from the coasts of Nicaragua and Costa Rica. At 7 km long and 4 km wide, this Colombian island territory remains one of the region's best-kept secrets — protected by its isolation, unspoiled by mass tourism.",
+      "Alligator View is on Southwest Bay, consistently ranked among the island's finest beaches. The house sits 20 metres from the water with full visual dominance over the bay from every level."
+    ],
+    "image": "images/deck-ocean-view.jpg",
+    "map_card": {
+      "title": "Alligator View",
+      "subtitle": "Southwest Bay · Providencia · Colombia"
+    }
+  },
+
+  "contact": {
+    "eyebrow": "Enquiries & Reservations",
+    "title": "Plan Your Stay",
+    "intro": "Alligator View is available for full-villa rental throughout the year. Reach out directly to confirm availability, discuss pricing, and arrange your stay at one of the Caribbean's most serene private retreats.",
+    "owner": "Santiago Pombo",
+    "email": "spombo1@yahoo.com",
+    "phone_landline": "+57 601 255 3774",
+    "phone_mobile":   "+57 320 205 4967",
+    "address": "Bahía Suroeste, Providencia Isla, Colombia",
+    "form": {
+      "submit_label": "Send Enquiry",
+      "fields": [
+        { "name": "firstName",  "label": "First Name",        "type": "text",     "placeholder": "Your name",              "required": true },
+        { "name": "lastName",   "label": "Last Name",         "type": "text",     "placeholder": "Last name",              "required": true },
+        { "name": "email",      "label": "Email Address",     "type": "email",    "placeholder": "you@example.com",        "required": true },
+        { "name": "checkin",    "label": "Check-in Date",     "type": "date",     "placeholder": "",                       "required": false },
+        { "name": "checkout",   "label": "Check-out Date",    "type": "date",     "placeholder": "",                       "required": false },
+        { "name": "guests",     "label": "Number of Guests",  "type": "select",   "options": ["1–2 guests","3–4 guests","5–6 guests","7–8 guests"], "required": false },
+        { "name": "message",    "label": "Message",           "type": "textarea", "placeholder": "Tell us about your visit, any questions, special requirements...", "required": false }
+      ]
+    }
+  },
+
+  "footer": {
+    "logo": "Alligator View",
+    "tagline": "Providencia, Colombia",
+    "copyright": "© 2025 Alligator View · Bahía Suroeste, Providencia"
+  }
+}
