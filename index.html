@@ -6,6 +6,9 @@
   <meta name="description" content="Alligator View — A private Caribbean villa in Southwest Bay, Providencia Island, Colombia. 4 bedrooms, sleeps 8, 20 metres from the beach."/>
   <title>Alligator View — Providencia, Colombia</title>
 
+  <script src="language.js"></script>
+  <link rel="alternate" hreflang="en" href="https://alligatorview.com/?lang=en"/>
+  <link rel="alternate" hreflang="es" href="https://alligatorview.com/es.html"/>
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +29,14 @@
     <li><a href="#location">Location</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a href="#contact" class="nav-cta">Check Availability</a>
+  <div class="nav-actions">
+    <a href="#contact" class="nav-cta">Check Availability</a>
+    <div class="language-switch" role="group" aria-label="Language">
+      <a href="/?lang=en" lang="en" hreflang="en" data-language="en" aria-current="true" aria-label="English">EN</a>
+      <span aria-hidden="true">/</span>
+      <a href="/es.html?lang=es" lang="es" hreflang="es" data-language="es" aria-label="Español">ES</a>
+    </div>
+  </div>
 </nav>
 
 
@@ -235,10 +245,6 @@
         <svg class="amenity-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
         <div class="amenity-text"><strong>Rooftop Sun Terrace</strong>Loungers, full bay panorama</div>
       </div>
-      <div class="amenity-item">
-        <svg class="amenity-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-        <div class="amenity-text"><strong>Solar Panels</strong>Sustainable Caribbean living</div>
-      </div>
     </div>
   </div>
 </div>
@@ -319,31 +325,31 @@
       <input type="hidden" name="_template" value="table"/>
       <div class="form-row">
         <div class="form-group">
-          <label>First Name</label>
-          <input type="text" name="firstName" placeholder="Your name" required/>
+          <label for="firstName">First Name</label>
+          <input id="firstName" type="text" name="firstName" placeholder="Your name" required/>
         </div>
         <div class="form-group">
-          <label>Last Name</label>
-          <input type="text" name="lastName" placeholder="Last name" required/>
+          <label for="lastName">Last Name</label>
+          <input id="lastName" type="text" name="lastName" placeholder="Last name" required/>
         </div>
       </div>
       <div class="form-group">
-        <label>Email Address</label>
-        <input type="email" name="email" placeholder="you@example.com" required/>
+        <label for="email">Email Address</label>
+        <input id="email" type="email" name="email" placeholder="you@example.com" required/>
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label>Check-in Date</label>
-          <input type="date" name="checkin"/>
+          <label for="checkin">Check-in Date</label>
+          <input id="checkin" type="date" name="checkin"/>
         </div>
         <div class="form-group">
-          <label>Check-out Date</label>
-          <input type="date" name="checkout"/>
+          <label for="checkout">Check-out Date</label>
+          <input id="checkout" type="date" name="checkout"/>
         </div>
       </div>
       <div class="form-group">
-        <label>Number of Guests</label>
-        <select name="guests">
+        <label for="guests">Number of Guests</label>
+        <select id="guests" name="guests">
           <option>1–2 guests</option>
           <option>3–4 guests</option>
           <option>5–6 guests</option>
@@ -351,8 +357,8 @@
         </select>
       </div>
       <div class="form-group">
-        <label>Message</label>
-        <textarea name="message" placeholder="Tell us about your visit, any questions, special requirements..."></textarea>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Tell us about your visit, any questions, special requirements..."></textarea>
       </div>
       <button type="submit" class="form-submit">Send Enquiry</button>
     </form>
@@ -379,10 +385,10 @@
 
 <!-- ── LIGHTBOX ── -->
 <div class="lightbox" id="lightbox">
-  <button class="lightbox-close" id="lbClose">×</button>
-  <button class="lb-prev" id="lbPrev">&#8249;</button>
+  <button class="lightbox-close" id="lbClose" aria-label="Close gallery">×</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
   <img id="lightboxImg" src="" alt="Gallery image"/>
-  <button class="lb-next" id="lbNext">&#8250;</button>
+  <button class="lb-next" id="lbNext" aria-label="Next image">&#8250;</button>
 </div>
 
 

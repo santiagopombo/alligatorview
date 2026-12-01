@@ -696,3 +696,44 @@ footer {
   .form-row { grid-template-columns: 1fr; }
   footer { flex-direction: column; text-align: center; padding: 40px 24px; }
 }
+
+/* High-contrast hero and compact bilingual navigation. */
+.hero-overlay {
+  background: linear-gradient(180deg, rgba(3,24,31,.48) 0%, rgba(3,24,31,.12) 32%, rgba(3,24,31,.88) 100%);
+}
+.hero-eyebrow {
+  display: inline-block;
+  max-width: 100%;
+  padding: .65rem .9rem;
+  background: rgba(3,24,31,.84);
+  border-left: 3px solid #f4d69d;
+  color: #fff1d5;
+  font-size: .875rem;
+  font-weight: 400;
+  letter-spacing: .16em;
+  line-height: 1.65;
+  text-shadow: 0 1px 3px rgba(0,0,0,.5);
+}
+.hero-title { line-height: 1.08; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
+.hero-title em { color: #fff1d5; }
+.hero-subtitle { color: #fff; font-weight: 400; font-size: .875rem; letter-spacing: .16em; line-height: 1.7; }
+.nav-actions { display: flex; align-items: center; gap: 1rem; }
+.language-switch { display: flex; align-items: center; gap: .2rem; flex-shrink: 0; padding: .15rem; background: rgba(3,24,31,.8); border: 1px solid rgba(255,255,255,.5); border-radius: 4px; color: #fff; }
+.language-switch a { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 40px; color: #fff; font-size: .875rem; text-decoration: none; }
+.language-switch a[aria-current="true"] { background: #fff1d5; color: #0a3d4a; border-radius: 2px; font-weight: 400; }
+.language-switch a:focus-visible { outline: 2px solid #f4d69d; outline-offset: 3px; }
+@media (max-width: 1200px) { .nav-links { gap: 16px; } nav, nav.scrolled { padding-left: 24px; padding-right: 24px; } }
+@media (max-width: 1050px) { .nav-links { display: none; } }
+@media (max-width: 600px) {
+  .nav-actions .nav-cta { display: none; }
+  .nav-logo { font-size: 1.05rem; letter-spacing: .1em; }
+  .hero { height: auto; min-height: 100svh; padding: 140px 0 70px; }
+  .hero-content { padding: 0 24px; width: 100%; }
+  .hero-title { font-size: clamp(3rem, 12vw, 4.5rem); }
+  .hero-eyebrow { letter-spacing: .1em; }
+  .hero-subtitle { letter-spacing: .08em; }
+  .hero-actions { flex-wrap: wrap; gap: 20px; }
+  .hero-actions .btn-primary { padding: 14px 24px; font-size: .875rem; letter-spacing: .08em; }
+  .hero-actions .btn-ghost { font-size: .875rem; letter-spacing: .08em; }
+  .footer-nav { flex-wrap: wrap; justify-content: center; gap: 16px; }
+}
