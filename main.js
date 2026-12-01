@@ -79,18 +79,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
 
-  /* ── CONTACT FORM ── */
-  const form = document.getElementById('contactForm');
-  if (form) {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const btn = form.querySelector('.form-submit');
-      btn.textContent = 'Message Sent ✓';
-      btn.style.background = '#1a6b7a';
-      btn.disabled = true;
-      // To wire up real email: replace this with a Cloudflare Worker
-      // or use a service like Formspree / Web3Forms (see README)
-    });
-  }
+  // Contact form posts directly to FormSubmit; delivery status is handled there.
 
 });
