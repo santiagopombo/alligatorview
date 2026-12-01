@@ -12,4 +12,4 @@ The Sites project identity is in .openai/hosting.json. Publish through the Sites
 
 ## Languages
 
-English content is in dist/index.html and Spanish in dist/es.html. Keep both pages in sync for content changes. language.js detects the browser’s primary language on the first root-page visit (Spanish for es variants, otherwise English), and remembers explicit EN/ES choices where local storage is available. Direct /es.html links always open Spanish. Shared styles and image assets serve both pages.
+English content is in dist/index.html and Spanish in dist/es.html. Keep both pages in sync for content changes. language.js detects the browser’s primary language on the first root-page visit (Spanish for es variants, otherwise English), and remembers explicit EN/ES choices where local storage is available. Direct /es links always open Spanish. Shared styles and image assets serve both pages.

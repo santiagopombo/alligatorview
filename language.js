@@ -1,6 +1,6 @@
 /* English and Spanish are rendered as complete static pages, including without JS. */
 (() => {
-  const current = /\/es\.html$/.test(window.location.pathname) ? 'es' : 'en';
+  const current = /\/es(?:\.html)?\/?$/.test(window.location.pathname) ? 'es' : 'en';
   const explicit = new URLSearchParams(window.location.search).get('lang');
   let saved;
   try { saved = localStorage.getItem('alligatorview-language'); } catch (_) {}
@@ -12,7 +12,7 @@
     try { localStorage.setItem('alligatorview-language', explicit); } catch (_) {}
   }
   if (preferred !== current) {
-    const target = new URL(preferred === 'es' ? '/es.html' : '/', location.origin);
+    const target = new URL(preferred === 'es' ? '/es' : '/', location.origin);
     target.search = location.search;
     target.hash = location.hash;
     location.replace(target.href);
